@@ -3,16 +3,16 @@
     "AdsController": 
       {
 
-	"aPackage_name": "com.CODCallofDuty.Coloring.CallofDuty",
+	"aPackage_name": "com.TheAmazing.PomniColoring.DigitalCircus",
 
         "NetworkAds": "yandex",
         "BannerAdmob": "ca-app-pub-3940256099942544/6300978111",
         "InterstitialAdmob": "ca-app-pub-3940256099942544/1033173712",
         
          "yandexbanner": "demo-banner-yandex",
-        "yandexinter": "demo-interstitial-yandex",
-        "yandexappopen": "demo-appopenad-yandex",
-        "yandexrewarded": "demo-rewarded-yandex",
+        "yandexinter": "demadex",
+        "yandexappopen": "decndex",
+        "yandexrewarded": "dedndex",
 
 
         "UnityGameID": "4868185",
